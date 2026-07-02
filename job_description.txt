@@ -1,0 +1,6 @@
+Python
+Machine Learning
+Git
+Docker
+SQL
+AWS

@@ -1,0 +1,9 @@
+streamlit
+google-genai
+pymupdf
+python-docx
+pandas
+spacy
+sentence-transformers
+scikit-learn
+python-dotenv
